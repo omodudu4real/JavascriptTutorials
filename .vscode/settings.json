@@ -1,0 +1,7 @@
+{
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": false,
+  "editor.guides.bracketPairsHorizontal": false,
+  "workbench.list.smoothScrolling": true,
+  "editor.cursorBlinking": "blink"
+}
